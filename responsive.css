@@ -1,0 +1,95 @@
+/* Responsive CSS */
+@media screen and (max-width: 768px) {
+    /* Navbar */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+        margin-inline: 20px;
+        margin-bottom: 10px;
+    }
+    nav ul li a {
+        padding: 5px 0;
+    }
+
+    /* Hero Section */
+    .hero h1 {
+        font-size: 32px;
+    }
+    .hero h2 {
+        font-size: 24px;
+    }
+    .hero p {
+        font-size: 14px;
+    }
+    .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    /* About Section */
+    .about {
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-card {
+        flex-direction: column;
+        padding: 20px;
+        max-width: 100%;
+    }
+    .about-card img {
+        margin: 0 0 20px 0;
+        width: 120px;
+    }
+    .about-info h3 {
+        font-size: 20px;
+    }
+
+    /* Projects Section */
+    .project-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 15px;
+    }
+    .project-card:nth-child(even) {
+        flex-direction: column;
+    }
+    .project-image {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .project-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    /* Form Section */
+    .form-container {
+        width: 90%;
+        padding: 15px;
+    }
+    input, textarea {
+        width: 100%;
+        font-size: 0.9rem;
+    }
+    button {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 15px 10px;
+    }
+    .social-icons {
+        gap: 10px;
+    }
+    .social-icons a {
+        font-size: 1.2rem;
+    }
+}
